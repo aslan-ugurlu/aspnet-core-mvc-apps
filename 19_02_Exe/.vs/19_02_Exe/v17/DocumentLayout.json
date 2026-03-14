@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|c:\\users\\mehme\\source\\repos\\19_02_exe\\19_02_exe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|solutionrelative:19_02_exe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|c:\\users\\mehme\\source\\repos\\19_02_exe\\19_02_exe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|solutionrelative:19_02_exe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/aspnet__19_02_Exe_10697489_7514_4584_bbeb_9577d8fcc4ed/True/SqlTable/dbo.kamp.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|c:\\users\\mehme\\source\\repos\\19_02_exe\\19_02_exe\\models\\kamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|solutionrelative:19_02_exe\\models\\kamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|c:\\users\\mehme\\source\\repos\\19_02_exe\\19_02_exe\\controllers\\kampscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|solutionrelative:19_02_exe\\controllers\\kampscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|c:\\users\\mehme\\source\\repos\\19_02_exe\\19_02_exe\\data\\migrations\\20260219082605_versiyon3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|solutionrelative:19_02_exe\\data\\migrations\\20260219082605_versiyon3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|c:\\users\\mehme\\source\\repos\\19_02_exe\\19_02_exe\\data\\migrations\\20260219063726_versiyon2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEADFBD6-D978-403C-833A-06F12BEF9E83}|19_02_Exe\\19_02_Exe.csproj|solutionrelative:19_02_exe\\data\\migrations\\20260219063726_versiyon2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 271,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.kamp.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/aspnet__19_02_Exe_10697489_7514_4584_bbeb_9577d8fcc4ed/True/SqlTable/dbo.kamp.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/aspnet__19_02_Exe_10697489_7514_4584_bbeb_9577d8fcc4ed/True/SqlTable/dbo.kamp.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-19T08:26:34.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260219082605_versiyon3.cs",
+              "DocumentMoniker": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Data\\Migrations\\20260219082605_versiyon3.cs",
+              "RelativeDocumentMoniker": "19_02_Exe\\Data\\Migrations\\20260219082605_versiyon3.cs",
+              "ToolTip": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Data\\Migrations\\20260219082605_versiyon3.cs",
+              "RelativeToolTip": "19_02_Exe\\Data\\Migrations\\20260219082605_versiyon3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:26:05.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "19_02_Exe\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "19_02_Exe\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T07:59:26.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "19_02_Exe\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "19_02_Exe\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T06:39:50.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260219063726_versiyon2.cs",
+              "DocumentMoniker": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Data\\Migrations\\20260219063726_versiyon2.cs",
+              "RelativeDocumentMoniker": "19_02_Exe\\Data\\Migrations\\20260219063726_versiyon2.cs",
+              "ToolTip": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Data\\Migrations\\20260219063726_versiyon2.cs",
+              "RelativeToolTip": "19_02_Exe\\Data\\Migrations\\20260219063726_versiyon2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:37:26.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "kampsController.cs",
+              "DocumentMoniker": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Controllers\\kampsController.cs",
+              "RelativeDocumentMoniker": "19_02_Exe\\Controllers\\kampsController.cs",
+              "ToolTip": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Controllers\\kampsController.cs",
+              "RelativeToolTip": "19_02_Exe\\Controllers\\kampsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:35:04.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "kamp.cs",
+              "DocumentMoniker": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Models\\kamp.cs",
+              "RelativeDocumentMoniker": "19_02_Exe\\Models\\kamp.cs",
+              "ToolTip": "C:\\Users\\mehme\\source\\repos\\19_02_Exe\\19_02_Exe\\Models\\kamp.cs",
+              "RelativeToolTip": "19_02_Exe\\Models\\kamp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:31:55.023Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

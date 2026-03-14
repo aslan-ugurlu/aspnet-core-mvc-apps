@@ -1,0 +1,49 @@
+﻿@model _26_02_Exe.Models.okul
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>okul</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+            <div class="form-group">
+                <label asp-for="Okul_adi" class="control-label"></label>
+                <input asp-for="Okul_adi" class="form-control" />
+                <span asp-validation-for="Okul_adi" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Okul_kategorisi" class="control-label"></label>
+                <input asp-for="Okul_kategorisi" class="form-control" />
+                <span asp-validation-for="Okul_kategorisi" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Sehir" class="control-label"></label>
+                <input asp-for="Sehir" class="form-control" />
+                <span asp-validation-for="Sehir" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Ogrenci_sayisi" class="control-label"></label>
+                <input asp-for="Ogrenci_sayisi" class="form-control" />
+                <span asp-validation-for="Ogrenci_sayisi" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
