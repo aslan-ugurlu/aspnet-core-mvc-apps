@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CampBooking</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/CampBooking.styles.css" asp-append-version="true" />
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+        h4 a{
+            text-decoration:none;
+            color:limegreen;
+            font-size:20px;
+            opacity:75;
+        }
+        nav div div ul li{
+            text-decoration:none;
+            color:black;
+            opacity:75%;
+        }
+        nav div div ul li:hover{
+            background-color:limegreen;
+            transition-duration:0.6s;
+        }
+        body{
+            background-color:#F7F7F7;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index" style="font-size:35px;"><font style="color:limegreen">D</font>ogada KAMP</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between ">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Anasayfa</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="kamps" asp-action="Index">Listeleme</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="" asp-action="">Ekleme</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="" asp-action="">İletişim</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="" asp-action="">Hakkımda</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container">
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="~/img/1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>First slide label</h5>
+                        <p>Cras justo odio, dapibus ac facilisis in, egastas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="~/img/2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Second slide label</h5>
+                        <p>Cras justo odio, dapibus ac facilisis in, egastas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                    <div class="card" style="width: 22rem;margin:auto;border:0px;margin-top:5%;">
+                        <div class="card-body" style="background-color:#F7F7F7;">
+                            <p class="card-header" style="background-color:#F7F7F7; border:0px;">Deep Sky <font style="font-size:10px;">By</font> <font style="color:limegreen;">Srawat56</font></p>
+                    </div>
+                    <img src="~/img/thumb1.jpg" class="card-img-top" alt="...">
+                </div>
+            </div>
+            <div class="col-md-4">
+                    <div class="card" style="width: 22rem;margin:auto;border:0px;margin-top:5%;">
+                        <div class="card-body" style="background-color:#F7F7F7;">
+                            <p class="card-header" style="background-color:#F7F7F7; border:0px;">Deep Sky <font style="font-size:8px;">By</font> <font style="color:limegreen;">Paul Venter</font></p>
+                        </div>
+                    <img src="~/img/thumb2.jpg" class="card-img-top" alt="...">
+                </div>
+            </div>
+            <div class="col-md-4">
+                    <div class="card" style="border:0px; margin-top:5%; ">
+                        <div class="card-body" style="background-color:#F7F7F7;">
+                            <h5 class="card-title">Details</h5>
+                            <p class="card-text" style="font-size:12px; opacity:60%;">Respond is a fully responsive website template utilizing Twitter's Bootstrap framework. What does that mean? First of all, the website will respond according to the size of the viewers browser window. Go on; try it out. Resize your windows. On top of that, that framework offers loads of ready-to-go features. Check it out with the button below.<br /> <br /> <i>Awfulmedia.com</i></p>
+                            <a href="#" class="btn btn-success">All Features</a>
+                        </div>
+                    </div>
+            </div>
+        </div>
+        </div>
+    </header>
+    <div class="container" style="margin-top:1%;">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" style="margin-top:5%;">
+                    <div class="card" style="width: 18rem; border:0px; margin:auto;">
+                        <div class="card-body h-100">
+                            <h5 class="card-title">Navigation</h5>
+                            <p class="card-text">
+                                <hr />
+                                <h4>
+                                    <a asp-area="" asp-controller="Home" asp-action="Index">Anasayfa</a>
+                                </h4>
+                                <h4>
+                                    <a asp-area="" asp-controller="kamps" asp-action="Index">Listeleme</a>
+                                </h4>
+                                <h4><a href="">Ekleme</a> </h4>
+                                <h4><a href="">İletişim</a> </h4>
+                                <h4><a href="">Hakkımda</a> </h4>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" style="margin-top:5%;">
+                    <div class="card" style="width: 18rem; border:0px;margin:auto;">
+                        <div class="card-body h-100">
+                            <h5 class="card-title">Twitter</h5>
+                            <p class="card-text">
+                                <hr />
+                                <font style="font-size:15px; color:limegreen;">&#64;AwfulMedia</font>
+                                <font style="font-size:12px;">This is what my tweet looks like on this website. Tweet tweet. Twitter. Twatter.</font>
+                                <font style="font-size:12px;"><i>3 days ago</i></font>
+                                <br /><br />
+                                <font style="font-size:15px; color:limegreen;">&#64;AwfulMedia</font>
+                                <font style="font-size:12px;">This is what my tweet looks like on this website. Tweet tweet. Twitter. Twatter.</font>
+                                <font style="font-size:12px;"><i>3 days ago</i></font>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" style="margin-top:5%;">
+                    <div class="card" style="width: 18rem; border:0px;margin:auto;">
+                        <div class="card-body h-100">
+                            <h5 class="card-title">Details</h5>
+                            <p class="card-text">
+                                <hr />
+                            <p class="card-text" style="font-size:12px; opacity:60%;">Respond is a fully responsive website template utilizing Twitter's Bootstrap framework. What does that mean? First of all, the website will respond according to the size of the viewers browser window. Go on; try it out. Resize your windows. On top of that, that framework offers loads of ready-to-go features. Check it out with the button below.<br /> <br /> <i>Awfulmedia.com</i></p>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <p style="opacity:60%; text-align:right; margin-right:5%;"> &copy;2012 Your Company <br />Design by AMP 11B </p>
+
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
